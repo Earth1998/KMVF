@@ -19,4 +19,4 @@ CAR-T dataset [GSE153697](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE
 
 Toripalimab dataset [GSE207422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207422)
 
-Rituximab dataset GSE150930
+Rituximab dataset [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150930)

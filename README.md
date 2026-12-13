@@ -1,4 +1,4 @@
-# Knowledge-informed multi-view fusion framework for drug response prediction
+# KMVF
 
 
 ### Installing

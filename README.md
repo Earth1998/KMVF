@@ -11,15 +11,11 @@ conda activate gear_mcl
 
 ### Datasets
 
-The datasets can be download from [here](https://doi.org/10.5281/zenodo.21715575).
-
-KDM5-C70 [GSE104987](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104987)
-
-CAR-T [GSE153697](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153697)
-
-Toripalimab [GSE207422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207422)
-
-Rituximab [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150930)
+The datasets can be download from [here](https://doi.org/10.5281/zenodo.21715575).  
+KDM5-C70 [GSE104987](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE104987)  
+CAR-T [GSE153697](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153697)  
+Toripalimab [GSE207422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE207422)  
+Rituximab [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150930)  
 
 
 ```text

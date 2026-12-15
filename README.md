@@ -31,6 +31,10 @@ data/
 │   └── counts.mtx
 │   └── genes.csv
 │   └── metadata.csv
+├── gdsc_csv/
+│   └── gdsc_smiles.csv
+│   └── gdsc2_rma.csv
+│   └── cell_line_gex_rma.csv
 └── ...
 ```
 

@@ -26,13 +26,15 @@ Rituximab [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1509
 ```text
 data/
 ├── cell_csv/
-│   └── depmap_gex_tpm.csv
+│   └── dist_matrix.npy
+│   └── niche_gene.csv
 ├── hgnc_csv/
-│   └── cell_line_gex_rma.csv
-│   └── gdsc_smiles.csv
-│   └── GDSC2_fitted_dose_response_27Oct23.xlsx
-│   └── gdsc2_rma.csv
+│   └── hgnc_af_uniprot_gene.csv
+│   └── hgnc_prot_gene.csv
 ├── sc_csv/
-│   └── tcga_gex_tpm.csv
+│   └── barcodes.csv
+│   └── counts.mtx
+│   └── genes.csv
+│   └── metadata.csv
 └── ...
 ```

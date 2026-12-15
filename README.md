@@ -24,7 +24,6 @@ Rituximab [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE1509
 ### Directory
 
 ```text
-
 data/
 ├── depmap_csv/
 │   └── depmap_gex_tpm.csv

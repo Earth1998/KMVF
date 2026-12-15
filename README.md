@@ -21,7 +21,6 @@ Toripalimab [GSE207422](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE20
 
 Rituximab [GSE150930](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150930)
 
-### Directory
 
 ```text
 data/
